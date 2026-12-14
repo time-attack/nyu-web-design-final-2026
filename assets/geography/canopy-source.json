@@ -1,0 +1,28 @@
+{
+  "service": "https://image.gis.lacounty.gov/image/rest/services/LARIAC7/TREE_CANOPY_2023/ImageServer",
+  "request": {
+    "bbox": "-118.455,33.906,-118.350,33.980",
+    "bboxSR": 4326,
+    "imageSR": 4326,
+    "size": "3800,3200",
+    "format": "png32",
+    "interpolation": "RSP_NearestNeighbor",
+    "adjustAspectRatio": false
+  },
+  "response": {
+    "href": "https://image.gis.lacounty.gov/image/rest/directories/arcgisoutput/LARIAC7/TREE_CANOPY_2023_ImageServer/_ags_11404f93_c282_4012_a3d3_1b08b69b1264.png",
+    "width": 3800,
+    "height": 3200,
+    "extent": {
+      "xmin": -118.455,
+      "ymin": 33.906,
+      "xmax": -118.35,
+      "ymax": 33.98,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      }
+    },
+    "scale": 0
+  }
+}

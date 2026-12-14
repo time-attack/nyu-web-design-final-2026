@@ -1,0 +1,29 @@
+{
+  "service": "https://image.gis.lacounty.gov/image/rest/services/LARIAC7/LANDCOVER_2023/MapServer",
+  "request": {
+    "f": "json",
+    "bbox": "-118.455,33.906,-118.350,33.980",
+    "bboxSR": 4326,
+    "imageSR": 4326,
+    "size": "3600,2540",
+    "format": "png32",
+    "transparent": "true",
+    "layers": "show:0,1"
+  },
+  "response": {
+    "href": "https://image.gis.lacounty.gov/image/rest/directories/arcgisoutput/LARIAC7/LANDCOVER_2023_MapServer/_ags_mapeb9a943e0f164c1790aae0c7d86a83be.png",
+    "width": 3600,
+    "height": 2540,
+    "extent": {
+      "xmin": -118.455,
+      "ymin": 33.90595833333333,
+      "xmax": -118.35,
+      "ymax": 33.980041666666665,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      }
+    },
+    "scale": 12271.415387087769
+  }
+}

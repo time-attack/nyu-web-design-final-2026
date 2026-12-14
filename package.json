@@ -1,0 +1,9 @@
+{
+  "name": "sina-matian-flight",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 scripts/dev-server.py",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

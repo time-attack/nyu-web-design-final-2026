@@ -1,0 +1,78 @@
+<!doctype html>
+
+<html lang="en">
+<!-- THESIS: Fly into the actual résumé; preserve the signature experience.
+OWN-WORLD: Sunlit concrete, dark asphalt, deep Pacific blue, luminous clouds, cyan guidance.
+STORY: Orbit LAX, focus the G650ER, hold guided controls, depart through clouds, land on the page.
+FIRST VIEWPORT: Airport camera motion with compact identity and a clear control action at the margins.
+FORM: User-pinned cinematic flight; one continuous camera move ends at the live document's pixel scale. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7f8">
+<title>Sina Matian — A different way in</title>
+<meta name="description" content="Sina Matian — founder, developer, and independent security researcher. Take a flight from Los Angeles to explore my work.">
+<meta property="og:title" content="Sina Matian — Portfolio">
+<meta property="og:description" content="Independent security researcher and founder. A different way in.">
+<meta property="og:image" content="https://sinamatian.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/headshot.png">
+<link rel="canonical" href="https://sinamatian.com/">
+<link rel="stylesheet" href="assets/flight.css?v=20261214-quiet-controls-1">
+<script type="importmap">{"imports":{"./src/materials.js":"./src/materials.js?v=20261214-quiet-controls-1","./src/city.js":"./src/city.js?v=20261214-quiet-controls-1","./src/detail-kit.js":"./src/detail-kit.js?v=20261214-quiet-controls-1","./src/architecture.js":"./src/architecture.js?v=20261214-quiet-controls-1","./src/neighborhood.js":"./src/neighborhood.js?v=20261214-quiet-controls-1","./src/ground-detail.js":"./src/ground-detail.js?v=20261214-quiet-controls-1","three":"./assets/vendor/three.module.js","three/addons/controls/OrbitControls.js":"./assets/vendor/OrbitControls.js","./src/liveries.js":"./src/liveries.js?v=20261214-quiet-controls-1","./src/flight.js":"./src/flight.js?v=20261214-quiet-controls-1","./src/scenery.js":"./src/scenery.js?v=20261214-quiet-controls-1","./src/ground-route.js":"./src/ground-route.js?v=20261214-quiet-controls-1","./src/pilot.js":"./src/pilot.js?v=20261214-quiet-controls-1","./src/resume-floor.js":"./src/resume-floor.js?v=20261214-quiet-controls-1","./src/main.js":"./src/main.js?v=20261214-quiet-controls-1","./src/atmosphere.js":"./src/atmosphere.js?v=20261214-quiet-controls-1","./src/daylight.js":"./src/daylight.js?v=20261214-quiet-controls-1","./src/aircraft.js":"./src/aircraft.js?v=20261214-quiet-controls-1","./src/airport-details.js":"./src/airport-details.js?v=20261214-quiet-controls-1","./src/traffic.js":"./src/traffic.js?v=20261214-quiet-controls-1"}}</script>
+</head>
+<body>
+<a class="skip-link" href="preview/resume.html">Skip to résumé</a>
+<main id="experience" aria-label="Interactive flight from Los Angeles">
+  <canvas id="world" aria-label="Three-dimensional Los Angeles International Airport. Use the view controls to explore." tabindex="0"></canvas>
+  <div class="scene-shade" aria-hidden="true"></div>
+  <div class="speed-up" id="speedUp" hidden>
+    <div class="speed-streaks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="speed-notice">
+      <svg class="speed-chevrons" viewBox="0 0 48 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 10 10L4 26"/><path d="m18 6 10 10-10 10"/><path d="m32 6 10 10-10 10"/></svg>
+      <div class="speed-copy"><strong id="speedUpTitle" role="status">Speeding up</strong><span>Taxiway A <span aria-hidden="true">→</span> Runway 25L</span></div>
+      <div class="speed-remaining" aria-hidden="true"><b id="speedUpRemaining">5 s</b><span>to the turn</span></div>
+      <div class="speed-route" aria-hidden="true"><span id="speedUpProgress"></span></div>
+    </div>
+  </div>
+  <header class="topbar">
+    <a class="identity" href="./" aria-label="Sina Matian home"><span class="identity-mark">sm.</span><span>Sina Matian<span class="identity-description">Researcher & builder</span></span></a>
+    <nav aria-label="Main navigation"><a href="preview/resume.html">Résumé <span aria-hidden="true">↗</span></a><a href="blog.html">Writing <span aria-hidden="true">↗</span></a><a href="mailto:sina@sinamatian.com" class="contact-link">Say hello <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <section class="location" id="location"><span class="location-dot"></span><span><b>Los Angeles International</b><small>LAX · 33°56′ N 118°24′ W</small></span></section><button id="skipIntro" class="skip-intro">Go to your aircraft ↘</button>
+  <div class="map-labels" id="mapLabels" aria-hidden="true"></div>
+  
+  <aside class="view-tools" aria-label="Airport view controls">
+    <div class="tool-group"><button id="overview" title="Airport overview" aria-label="Airport overview" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg></button><button id="mapView" title="Map view" aria-label="Map view" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/></svg></button><button id="aircraftView" title="Aircraft view" aria-label="Aircraft view" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v20m0-16L3 14v2l9-4 9 4v-2l-9-8Zm0 12-4 3m4-3 4 3"/></svg></button></div>
+    <div class="tool-group"><button id="zoomIn" aria-label="Zoom in">+</button><button id="zoomOut" aria-label="Zoom out">−</button></div>
+    <button id="labelToggle" class="label-toggle" aria-label="Show airport labels" aria-pressed="false">Aa</button>
+    <div class="north-indicator" aria-label="North"><span id="northArrow">↑</span><small>N</small></div>
+  </aside>
+  <section class="departure-panel" id="departurePanel" aria-label="Your flight">
+    <h1>A different way in.</h1>
+    <p>Your flight starts in Los Angeles.</p>
+    <div class="aircraft-summary"><b>Gulfstream G650ER</b><span>Atlantic Aviation · LAX</span></div>
+    <button id="depart" class="primary" disabled><span>Preparing your flight</span><span aria-hidden="true">↗</span></button>
+    <div class="departure-bottom"><span>A guided departure</span><a href="preview/resume.html">Skip to résumé</a></div>
+  </section>
+  <section class="flight-panel" id="flightPanel" aria-label="Flight controls" hidden>
+    <div class="taxi-prompt" id="keyControls" aria-label="Hold only the highlighted taxi control">
+      <button class="taxi-control" id="taxiControl" data-key="w" aria-label="Hold W to move forward"><kbd>W ↑</kbd><span>Hold to taxi</span></button>
+    </div>
+    <button class="flight-icon" id="pause" aria-label="Pause flight" title="Pause flight" data-paused="false"><svg class="pause-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="play-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m8 4 12 8-12 8Z"/></svg></button>
+    <details class="flight-options" id="flightOptions">
+      <summary class="flight-icon" aria-label="Flight options" title="Flight options"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></summary>
+      <div class="flight-menu"><button id="sound" aria-pressed="false">Sound off</button><button id="playbackRate" hidden>1× playback</button><button id="skipTaxi">Skip to runway</button><button id="exitFlight">Return to aircraft</button><a href="preview/resume.html">Open résumé ↗</a></div>
+    </details>
+  </section>
+  <div class="scene-caption" id="sceneCaption">Los Angeles. Your departure point.</div>
+  <footer class="map-footer"><span id="interactionHint">Drag to explore <span aria-hidden="true">·</span> Scroll to zoom</span><a href="SOURCES.md" id="sourcesLink">Map: © OpenStreetMap · Buildings: LA County</a></footer>
+  <div class="loading-state" id="loader" role="status"><span class="loading-wordmark">sm.</span><h2>Meet me in Los Angeles.</h2><p id="loadText">Preparing the airport</p><div class="loading-track"><span id="loadProgress"></span></div><a href="preview/resume.html">Go straight to my résumé ↗</a></div>
+
+</main>
+<noscript><div class="no-script"><h1>Sina Matian</h1><p>Founder, developer, and independent security researcher.</p><a href="preview/resume.html">Read my résumé</a><a href="blog.html">Read my writing</a></div></noscript>
+<script src="osm_lax_data.js"></script>
+<script type="module" src="src/main.js?v=20261214-quiet-controls-1"></script>
+<script>if(new URLSearchParams(location.search).has('board'))location.replace('preview/resume.html');setTimeout(()=>{if(!window.FLIGHT_READY){document.getElementById('loadText').textContent='The 3D airport is taking a little longer. You can open the résumé below.';}},18000);</script>
+</body>
+</html>

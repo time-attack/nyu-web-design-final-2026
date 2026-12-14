@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "description": "Source geometry for a pre-positioned taxiway F start and westbound runway 25L lineup; not an FBO stand or an operational clearance.",
+  "origin": {
+    "lat": 33.9435,
+    "lon": -118.404
+  },
+  "units": "metres; east +X, south +Z",
+  "sourceUrl": "https://api.openstreetmap.org/api/0.6/map?bbox=-118.392,33.929,-118.373,33.946",
+  "crossCheckUrl": "https://www.lawa.org/sites/lawa/files/2026-02/ASM%202026.02.pdf",
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
+  "sourceFeatures": [
+    {
+      "id": "way/727108654",
+      "tags": {
+        "aeroway": "taxiway",
+        "ref": "F",
+        "source": "FAA;bing_imagery_0.25m_201005",
+        "source_ref": "00237AD"
+      },
+      "nodes": [
+        {
+          "id": "node/206036041",
+          "p": [
+            1907.61,
+            336.06
+          ]
+        },
+        {
+          "id": "node/10026089954",
+          "p": [
+            1910.17,
+            356.98
+          ]
+        },
+        {
+          "id": "node/8105298216",
+          "p": [
+            1911.32,
+            366.91
+          ]
+        },
+        {
+          "id": "node/8105298215",
+          "p": [
+            1911.66,
+            371.47
+          ]
+        },
+        {
+          "id": "node/8105298236",
+          "p": [
+            1914.6,
+            397.08
+          ]
+        },
+        {
+          "id": "node/143646731",
+          "p": [
+            1919.81,
+            441.46
+          ]
+        },
+        {
+          "id": "node/8105298247",
+          "p": [
+            1925.17,
+            484.87
+          ]
+        },
+        {
+          "id": "node/10026095775",
+          "p": [
+            1929.94,
+            526.08
+          ]
+        },
+        {
+          "id": "node/8105298281",
+          "p": [
+            1934.61,
+            564.66
+          ]
+        },
+        {
+          "id": "node/10026095776",
+          "p": [
+            1939.28,
+            600.07
+          ]
+        },
+        {
+          "id": "node/8105298280",
+          "p": [
+            1943.59,
+            634.92
+          ]
+        },
+        {
+          "id": "node/1523113708",
+          "p": [
+            1949.85,
+            684.41
+          ]
+        },
+        {
+          "id": "node/8105298260",
+          "p": [
+            1955.19,
+            731.95
+          ]
+        },
+        {
+          "id": "node/8105298080",
+          "p": [
+            1959.36,
+            768.58
+          ]
+        },
+        {
+          "id": "node/8105298079",
+          "p": [
+            1960.08,
+            774.44
+          ]
+        },
+        {
+          "id": "node/10026095771",
+          "p": [
+            1963.89,
+            807.36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "way/869928639",
+      "tags": {
+        "aeroway": "taxiway",
+        "ref": "F"
+      },
+      "nodes": [
+        {
+          "id": "node/8105298260",
+          "p": [
+            1955.19,
+            731.95
+          ]
+        },
+        {
+          "id": "node/8105298261",
+          "p": [
+            1953.29,
+            725.72
+          ]
+        },
+        {
+          "id": "node/8105298262",
+          "p": [
+            1949.16,
+            717.94
+          ]
+        },
+        {
+          "id": "node/8105298263",
+          "p": [
+            1944.06,
+            710.43
+          ]
+        },
+        {
+          "id": "node/8105298264",
+          "p": [
+            1938.18,
+            704.76
+          ]
+        },
+        {
+          "id": "node/8105298265",
+          "p": [
+            1932.23,
+            700.27
+          ]
+        },
+        {
+          "id": "node/8105298266",
+          "p": [
+            1924.55,
+            696.24
+          ]
+        },
+        {
+          "id": "node/8105298267",
+          "p": [
+            1916.69,
+            693.62
+          ]
+        },
+        {
+          "id": "node/8105298268",
+          "p": [
+            1909.96,
+            692.33
+          ]
+        },
+        {
+          "id": "node/8105298269",
+          "p": [
+            1902.83,
+            691.85
+          ]
+        },
+        {
+          "id": "node/8105298270",
+          "p": [
+            1890.1,
+            691.97
+          ]
+        }
+      ]
+    },
+    {
+      "id": "way/666526457",
+      "tags": {
+        "aeroway": "runway",
+        "heading": "083;263",
+        "heading:magnetic": "070.2;250.2",
+        "incline": "-0.19%",
+        "length": "3412",
+        "note_1:accuracy": "bing_0.25m imagery appears to be shifted ~2m @ ~240 deg based on runway endpoints.",
+        "note:accuracy": "bing_0.06m imagery appears to be shifted ~1m @ ~330 deg based on runway endpoints.",
+        "ref": "07R/25L",
+        "reverse_incline:spec": "-0.3%",
+        "source": "FAA;bing_imagery_0.06m_200801",
+        "source:date": "2011-10-20",
+        "source_ref": "00237AD",
+        "surface": "concrete",
+        "width": "60"
+      },
+      "nodes": [
+        {
+          "id": "node/1523113554",
+          "p": [
+            -1387.09,
+            1095.76
+          ]
+        },
+        {
+          "id": "node/3402826497",
+          "p": [
+            -1372.91,
+            1094.1
+          ]
+        },
+        {
+          "id": "node/6206684036",
+          "p": [
+            -1270.38,
+            1082.12
+          ]
+        },
+        {
+          "id": "node/7140527396",
+          "p": [
+            -1209.45,
+            1074.56
+          ]
+        },
+        {
+          "id": "node/7140527398",
+          "p": [
+            -878.74,
+            1033.51
+          ]
+        },
+        {
+          "id": "node/5907207683",
+          "p": [
+            -819.21,
+            1026.24
+          ]
+        },
+        {
+          "id": "node/202607276",
+          "p": [
+            -772.61,
+            1020.35
+          ]
+        },
+        {
+          "id": "node/5907207673",
+          "p": [
+            -724.6,
+            1014.48
+          ]
+        },
+        {
+          "id": "node/6206684198",
+          "p": [
+            -694.42,
+            1010.77
+          ]
+        },
+        {
+          "id": "node/6206684003",
+          "p": [
+            -568.87,
+            995.35
+          ]
+        },
+        {
+          "id": "node/6206684004",
+          "p": [
+            -467.41,
+            983.01
+          ]
+        },
+        {
+          "id": "node/10028606735",
+          "p": [
+            -364.31,
+            969.45
+          ]
+        },
+        {
+          "id": "node/10028606737",
+          "p": [
+            -359.33,
+            968.82
+          ]
+        },
+        {
+          "id": "node/6206691625",
+          "p": [
+            -352.75,
+            967.97
+          ]
+        },
+        {
+          "id": "node/10028606736",
+          "p": [
+            -328.64,
+            964.88
+          ]
+        },
+        {
+          "id": "node/202607699",
+          "p": [
+            -303.17,
+            961.7
+          ]
+        },
+        {
+          "id": "node/5907207684",
+          "p": [
+            -267.18,
+            958.08
+          ]
+        },
+        {
+          "id": "node/5907207700",
+          "p": [
+            -248.59,
+            955.67
+          ]
+        },
+        {
+          "id": "node/10028606738",
+          "p": [
+            -195.87,
+            949.16
+          ]
+        },
+        {
+          "id": "node/6206684005",
+          "p": [
+            -86.24,
+            935.6
+          ]
+        },
+        {
+          "id": "node/1534045889",
+          "p": [
+            184.79,
+            902.25
+          ]
+        },
+        {
+          "id": "node/10028606435",
+          "p": [
+            355.85,
+            880.95
+          ]
+        },
+        {
+          "id": "node/1523113803",
+          "p": [
+            383.84,
+            877.46
+          ]
+        },
+        {
+          "id": "node/10028606434",
+          "p": [
+            443.18,
+            870.16
+          ]
+        },
+        {
+          "id": "node/6240405824",
+          "p": [
+            476.85,
+            866.0
+          ]
+        },
+        {
+          "id": "node/1523114272",
+          "p": [
+            748.92,
+            832.5
+          ]
+        },
+        {
+          "id": "node/6240413014",
+          "p": [
+            838.14,
+            821.51
+          ]
+        },
+        {
+          "id": "node/143646667",
+          "p": [
+            950.16,
+            807.73
+          ]
+        },
+        {
+          "id": "node/10038176821",
+          "p": [
+            1004.4,
+            801.05
+          ]
+        },
+        {
+          "id": "node/6240415579",
+          "p": [
+            1015.79,
+            799.57
+          ]
+        },
+        {
+          "id": "node/8105298259",
+          "p": [
+            1119.65,
+            786.85
+          ]
+        },
+        {
+          "id": "node/203998621",
+          "p": [
+            1152.39,
+            782.82
+          ]
+        },
+        {
+          "id": "node/8105298270",
+          "p": [
+            1890.1,
+            691.97
+          ]
+        },
+        {
+          "id": "node/1523113708",
+          "p": [
+            1949.85,
+            684.41
+          ]
+        },
+        {
+          "id": "node/9327632537",
+          "p": [
+            1965.07,
+            682.48
+          ]
+        }
+      ]
+    },
+    {
+      "id": "way/1282990281",
+      "tags": {
+        "aeroway": "holding_position",
+        "holding_position:type": "runway"
+      },
+      "nodes": [
+        {
+          "id": "node/11905066168",
+          "p": [
+            1931.08,
+            772.43
+          ]
+        },
+        {
+          "id": "node/8105298080",
+          "p": [
+            1959.36,
+            768.58
+          ]
+        },
+        {
+          "id": "node/11905072069",
+          "p": [
+            1978.25,
+            766.36
+          ]
+        }
+      ]
+    }
+  ],
+  "runwayHoldingPoint": {
+    "id": "node/8105298080",
+    "p": [
+      1959.36,
+      768.58
+    ],
+    "tags": {
+      "aeroway": "holding_position",
+      "holding_position:type": "runway"
+    }
+  },
+  "illustrativeRoute": {
+    "label": "Taxiway F \u00b7 Runway 25L",
+    "p": [
+      1961.65,
+      788,
+      1960.08,
+      774.44,
+      1959.36,
+      768.58,
+      1955.19,
+      731.95,
+      1953.29,
+      725.72,
+      1949.16,
+      717.94,
+      1944.06,
+      710.43,
+      1938.18,
+      704.76,
+      1932.23,
+      700.27,
+      1924.55,
+      696.24,
+      1916.69,
+      693.62,
+      1909.96,
+      692.33,
+      1902.83,
+      691.85,
+      1890.1,
+      691.97,
+      1830,
+      699.37
+    ],
+    "start": {
+      "p": [
+        1961.65,
+        788
+      ],
+      "derivation": "Linear interpolation on source way/727108654 at local Z=788; 19.42m south of the mapped runway holding-position node. Chosen scene spawn, not a mapped parking stand."
+    },
+    "end": {
+      "p": [
+        1830,
+        699.37
+      ],
+      "derivation": "Linear interpolation on source runway way/666526457 at local X=1830."
+    },
+    "polylineLengthMetres": 200.68,
+    "interpretation": "A centerline guide. Steering remains manual. Curves may be smoothed as visual interpolation while respecting the source corridor; no claim that all spline samples are surveyed points.",
+    "shorterLineupOption": {
+      "p": [
+        1850,
+        696.91
+      ],
+      "derivation": "Linear interpolation on the same source runway way/666526457, shortening the final straight by approximately20m.",
+      "polylineLengthMetres": 180.53
+    }
+  },
+  "notes": [
+    "Official LAWA ASM 2026 v8 effective 2026-12-03 confirms F south of runway25L.",
+    "OSM coordinates carry source imagery accuracy notes of metre-scale offsets. Existing simplified runway data differs by roughly 3m near this intersection: reconcile guide and rendered pavement to one chosen dataset.",
+    "No dimensions, speed, or clearance is implied by this geometry. The scene represents a pre-positioned aircraft, not an entire FBO departure."
+  ],
+  "guidedDeparture": {
+    "revision": "2026-12-13, supersedes the previous 180 m manual taxi",
+    "startSourceId": "node/8105298264",
+    "start": [
+      1938.18,
+      704.76
+    ],
+    "end": [
+      1850,
+      696.91
+    ],
+    "roundedLengthMetres": 91.48857910513692,
+    "control": "Forward progress is automatic, with damped A/D lateral corrections bounded to 1.6 m. The corridor recenters before lineup.",
+    "taxiSpeedMetresPerSecond": 8.02,
+    "nominalTaxiSeconds": 12.85,
+    "nominalClickToAirSeconds": 20,
+    "interpretation": "The aircraft starts partway through the mapped F-to-25L connector. This is a shortened portfolio departure, not a parking stand or operational clearance."
+  }
+}

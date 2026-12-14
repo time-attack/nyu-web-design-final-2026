@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog · Sina Matian</title>
+<meta name="description" content="Selected research notes on access control and secure application design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/blog.css">
+</head>
+<body>
+  <main class="shell">
+    <div class="topbar">
+      <a class="brand" href="index.html">Sina</a>
+      <nav aria-label="Pages">
+        <a href="index.html">Airport</a>
+      </nav>
+    </div>
+
+    <section class="index-hero" aria-labelledby="hero-title"><div class="terminal-line">Research / selected notes</div><h1 id="hero-title">Field notes on trust.</h1><p>A recurring question in my application-security research: where does a product decide what a person is allowed to see or do?</p></section>
+<section aria-labelledby="notes"><h2 class="section-title" id="notes">Selected work</h2><div class="story-list"><article class="story-card" id="flighty"><div class="story-card__num">01</div><div class="story-card__body"><div class="story-card__meta">Flighty</div><h2>Subscription state</h2><p>An unusual data format can make a response hard to read without making it authoritative. The important design decision is which part of the system owns a subscription entitlement.</p></div></article>
+<article class="story-card" id="hinge"><div class="story-card__num">02</div><div class="story-card__body"><div class="story-card__meta">Hinge</div><h2>Feature authorization</h2><p>Hiding a premium feature in an interface is not the same as restricting access to it. An entitlement check belongs on the service that delivers the feature.</p></div></article>
+<article class="story-card" id="wix"><div class="story-card__num">03</div><div class="story-card__body"><div class="story-card__meta">Wix</div><h2>User-scoped data</h2><p>Being signed in establishes identity. It does not establish ownership of every record. A service must check the relationship between the user and the requested data.</p></div></article>
+<article class="story-card" id="vibecode"><div class="story-card__num">04</div><div class="story-card__body"><div class="story-card__meta">Vibecodeapp</div><h2>Remote access</h2><p>A development environment is also a trust boundary. Remote access should be tied to the identity and permissions of its owner.</p></div></article></div></section><footer>Sina Matian / selective disclosure / 2026</footer>
+  </main>
+</body>
+</html>
